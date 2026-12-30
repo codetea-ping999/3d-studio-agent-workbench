@@ -2,7 +2,7 @@
 
 Eight upstream projects organized by input, output, permission boundaries and quality gates. **A non-executing evaluation kit, not an integrated product.** No upstream project has been installed or run for this catalog.
 
-[日本語](README.ja.md) · [Evaluation](docs/EVALUATION.md) · [Safety](docs/SAFETY.md)
+[日本語](README.ja.md) · [Evaluation](docs/EVALUATION.md) · [Safety](docs/SAFETY.md) · [3D foundation annex: 20 references](docs/3D_FOUNDATION.md)
 
 ## Eight-tool map
 
