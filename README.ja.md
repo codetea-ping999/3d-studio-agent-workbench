@@ -2,7 +2,7 @@
 
 8つの上流リポジトリを、入力・出力・権限・品質検証の観点で整理します。**統合製品ではなく、実行しない評価キット**です。上流は未導入・未実行です。
 
-[English](README.md) · [評価手順](docs/EVALUATION.md) · [安全性](docs/SAFETY.md)
+[English](README.md) · [評価手順](docs/EVALUATION.md) · [安全性](docs/SAFETY.md) · [3D制作基盤20件](docs/3D_FOUNDATION.md)
 
 ## 8ツールの位置づけ
 

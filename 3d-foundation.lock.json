@@ -1,0 +1,626 @@
+{
+  "schema": 1,
+  "reviewed_utc": "2026-12-30T15:44:42+00:00",
+  "scope": "20 supplemental title/owner-matched references; base sources.lock.json unchanged. No code, weights, media, assets or tool execution.",
+  "items": [
+    {
+      "number": 1,
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "spdx": null,
+      "archived": false,
+      "branch": "main",
+      "commit": "705f5bd48dadf27760f57b10db3c4b70f8691dc7",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE.md"
+      ],
+      "id": "claude-code",
+      "layer": "orchestration",
+      "code_license_review": "Anthropic proprietary distribution; pinned LICENSE.md reserves rights",
+      "summary_en": "Coding-agent interface and permission-gated tool orchestration.",
+      "summary_ja": "開発エージェント・権限付きローカルツール調整。",
+      "requirements_en": "Official distribution, supported environment and authorized account/usage terms.",
+      "requirements_ja": "公式配布、対応環境、承認済みアカウント・利用条件。",
+      "review_en": "Not an open-source 3D engine; model availability and tool permissions separate. Reference overlaps Claude Code catalog.",
+      "review_ja": "OSS 3Dエンジンではない。モデル提供とツール権限は別。Claude Code集約と重複参照。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": true,
+      "weight_metadata": []
+    },
+    {
+      "number": 2,
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "spdx": null,
+      "archived": false,
+      "branch": "main",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "readme": "README.md",
+      "license_paths": [],
+      "id": "anthropic-skills",
+      "layer": "orchestration",
+      "code_license_review": "Per-skill terms; many Apache-2.0 according to README, no repository-wide SPDX",
+      "summary_en": "Reusable instructions and examples, not a 3D runtime.",
+      "summary_ja": "再利用する指示・例題。3D実行エンジンではない。",
+      "requirements_en": "Review individual skills, their instructions/scripts, licenses and tool access.",
+      "requirements_ja": "個別スキルの指示・スクリプト・ライセンス・権限確認。",
+      "review_en": "No evidence all are dedicated geometry/shader/export tools. Reference overlaps Claude Code catalog.",
+      "review_ja": "全部が形状・シェーダー・出力専用という根拠なし。Claude Code集約と重複参照。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": true,
+      "weight_metadata": []
+    },
+    {
+      "number": 3,
+      "repo": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "spdx": "NOASSERTION",
+      "archived": false,
+      "branch": "main",
+      "commit": "aeb33c4a7f9761f1428760579209344cbb7cb997",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "mcp-servers",
+      "layer": "orchestration",
+      "code_license_review": "Mixed MIT/Apache-2.0 transition; documentation CC-BY-4.0 per LICENSE",
+      "summary_en": "Reference MCP servers and educational integration examples.",
+      "summary_ja": "MCP参照サーバー・教育用接続例。",
+      "requirements_en": "Host and selected server dependencies, credentials and authorization vary.",
+      "requirements_ja": "ホスト・選択サーバーで依存・認証・権限条件が変わる。",
+      "review_en": "Reference implementation is not proof of production safety or universal app control. Review each server; overlaps Claude Code catalog.",
+      "review_ja": "参照実装は本番安全性・全アプリ制御保証ではない。個別審査、Claude Code集約と重複参照。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": true,
+      "weight_metadata": []
+    },
+    {
+      "number": 4,
+      "repo": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "spdx": "GPL-3.0",
+      "archived": false,
+      "branch": "main",
+      "commit": "b4b723bbe1f26c3c24ac14802c31eabddc50b0d9",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE",
+        "LICENSE-MIT"
+      ],
+      "id": "blender-mcp",
+      "layer": "modeling",
+      "code_license_review": "GPL-3.0-or-later current; MIT only through version 2.3.4 per LICENSE-MIT",
+      "summary_en": "Blender editing, material/scene review and supported export via MCP.",
+      "summary_ja": "Blender編集・素材/シーン確認・対応形式出力のMCP。",
+      "requirements_en": "Blender >=3.0, Python >=3.10, uv; current README notes external asset/model providers.",
+      "requirements_ja": "上流記載Blender 3.0以上、Python 3.10以上、uv。外部素材/モデル提供元も存在。",
+      "review_en": "Default arbitrary Python execution and server setup are risky; safe mode alone not authority. Review usage telemetry (minimal record default) and opt-out; optional external calls off. Existing GameDev catalog overlap.",
+      "review_ja": "既定の任意Python実行・サーバー設定に注意。セーフモードのみで権限保証なし。既定の最小利用記録・停止方法、任意外部通信OFFを確認。GameDev集約と重複。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": true,
+      "weight_metadata": []
+    },
+    {
+      "number": 5,
+      "repo": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "spdx": "MIT",
+      "archived": false,
+      "branch": "main",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "sculta",
+      "layer": "modeling",
+      "code_license_review": "MIT",
+      "summary_en": "Scriptable B-rep modeling, previews and exports; not universal Blender replacement.",
+      "summary_ja": "スクリプト型B-repモデリング・プレビュー・出力。Blender完全代替ではない。",
+      "requirements_en": "README says no GPU needed; Node 18+ route, Rust 1.82+ source build; some formats require additional tools.",
+      "requirements_ja": "README上GPU不要。Node 18以上経路、Rust 1.82以上ビルド。一部形式は別ツール。",
+      "review_en": "Repository description says 1.2 MB; pinned README says native programs under 9 MB and WASM about 3 MB. Earlier upstream benchmark not our test; STEP input and FBX/BLEND need special handling.",
+      "review_ja": "説明文1.2MBと固定READMEのネイティブ各9MB未満/WASM約3MBを区別。旧版上流ベンチは当方実測なし。STEP入力・FBX/BLENDは追加条件。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": []
+    },
+    {
+      "number": 6,
+      "repo": "princeton-vl/infinigen",
+      "url": "https://github.com/princeton-vl/infinigen",
+      "spdx": "BSD-3-Clause",
+      "archived": false,
+      "branch": "main",
+      "commit": "3a33ea7191a9cece395eb572ee6136643b3c2a80",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "infinigen",
+      "layer": "modeling",
+      "code_license_review": "BSD-3-Clause code; external assets/dependencies separate",
+      "summary_en": "Procedural scene and object generation with Blender/Python.",
+      "summary_ja": "Blender/Pythonによる手続き型空間・物体生成。",
+      "requirements_en": "Pinned install doc: minimal objects and CPU terrain on Mac ARM/Linux; CUDA terrain on Linux x86-64, not Mac ARM; WSL2 experimental.",
+      "requirements_ja": "固定導入文書：Mac ARM/Linuxで最小物体・CPU地形、CUDA地形はLinux x86-64、Mac ARM非対応、WSL2実験的。",
+      "review_en": "Scene quality and memory/compute depend on generators; render/export and asset provenance separately verified.",
+      "review_ja": "シーン品質・メモリ/計算量は生成器次第。描画・出力・素材出典を別検証。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "setup_doc": "docs/source/Installation.md",
+      "setup_doc_blob": "7e9625ddd1058e5c2e62c15b387bd96721d9eda1",
+      "weight_metadata": []
+    },
+    {
+      "number": 7,
+      "repo": "Tencent-Hunyuan/Hunyuan3D-2",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+      "spdx": "NOASSERTION",
+      "archived": false,
+      "branch": "main",
+      "commit": "f8db63096c8282cb27354314d896feba5ba6ff8a",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "id": "hunyuan3d-2",
+      "layer": "generation",
+      "code_license_review": "Tencent Hunyuan 3D 2.0 Community License, custom territorial/use terms",
+      "summary_en": "Image-conditioned mesh shape and texture stages; optional prompt/other workflow depends on model.",
+      "summary_ja": "画像条件付きの形状とテクスチャ生成段階。テキスト等はモデル/手順次第。",
+      "requirements_en": "README reports 6 GB VRAM for shape, 16 GB total shape+texture; OS/PyTorch/model-specific setup separate.",
+      "requirements_ja": "README記載形状6GB VRAM、形状＋テクスチャ計16GB。OS/PyTorch/モデル条件は別確認。",
+      "review_en": "Reported resources are not headroom or proof 16GB GPU fits. Exact community terms, checkpoint and asset permissions required.",
+      "review_ja": "記載容量は余裕込み・16GB GPU適合の保証ではない。独自条件・重み・素材権利確認。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": [
+        {
+          "id": "tencent/Hunyuan3D-2",
+          "sha": "9cd649ba6913f7a852e3286bad86bfa9a2d83dcf",
+          "license": "other",
+          "license_tags": [
+            "license:other"
+          ],
+          "gated": false,
+          "url": "https://huggingface.co/tencent/Hunyuan3D-2",
+          "evidence": "public model API metadata only; no weights fetched"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "repo": "microsoft/TRELLIS.2",
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "spdx": "MIT",
+      "archived": false,
+      "branch": "main",
+      "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "trellis2",
+      "layer": "generation",
+      "code_license_review": "MIT code and model per pinned README; dependencies have separate terms",
+      "summary_en": "Image-to-3D textured mesh/PBR assets.",
+      "summary_ja": "画像からテクスチャ付きメッシュ/PBRアセット。",
+      "requirements_en": "Linux only tested upstream; NVIDIA GPU >=24GB, A100/H100 verified upstream, recommended CUDA 12.4.",
+      "requirements_ja": "上流Linuxのみ試験、NVIDIA GPU 24GB以上、A100/H100確認、CUDA 12.4推奨。",
+      "review_en": "RTX 16GB below documented requirement; Mac/CPU unsupported by verified upstream scope. 24GB GPU model-specific compatibility not guaranteed. Output topology and PBR inspect.",
+      "review_ja": "16GB GPUは記載条件未満。Mac/CPUは上流確認外。24GB GPUの個別互換も保証なし。トポロジー/PBR確認。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": [
+        {
+          "id": "microsoft/TRELLIS.2-4B",
+          "sha": "af44b45f2e35a493886929c6d786e563ec68364d",
+          "license": "mit",
+          "license_tags": [
+            "license:mit"
+          ],
+          "gated": false,
+          "url": "https://huggingface.co/microsoft/TRELLIS.2-4B",
+          "evidence": "public model API metadata only; no weights fetched"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "repo": "facebookresearch/sam-3d-objects",
+      "url": "https://github.com/facebookresearch/sam-3d-objects",
+      "spdx": "NOASSERTION",
+      "archived": false,
+      "branch": "main",
+      "commit": "f91db411c50efee93d8db7aeb323885650f6f722",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "sam3d-objects",
+      "layer": "generation",
+      "code_license_review": "Custom SAM License covers code and checkpoints",
+      "summary_en": "Masked object from image to 3D shape/pose/texture/layout; Gaussian representation supported.",
+      "summary_ja": "画像内のマスク対象を3D形状・姿勢・質感・配置へ。Gaussian表現対応。",
+      "requirements_en": "Pinned setup requires Linux64, NVIDIA >=32GB VRAM; model access is manually gated on HF.",
+      "requirements_ja": "固定セットアップLinux64、NVIDIA 32GB VRAM以上。HF重みは手動ゲート。",
+      "review_en": "Not any photo/guaranteed watertight mesh; occluded parts inferred. 16/24GB GPUs below stated requirement. Consent and exact SAM terms required.",
+      "review_ja": "どんな写真も密閉メッシュ保証ではない。遮蔽部は推定。16/24GB GPUは条件未満。同意・SAM条件確認。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "setup_doc": "doc/setup.md",
+      "setup_doc_blob": "1da6cd77a185dee7cde52ee3f8bed679028a963c",
+      "weight_metadata": [
+        {
+          "id": "facebook/sam-3d-objects",
+          "sha": "2e73555018d2741ccd486e56c24fac41155a1dc6",
+          "license": "other",
+          "license_tags": [
+            "license:other"
+          ],
+          "gated": "manual",
+          "url": "https://huggingface.co/facebook/sam-3d-objects",
+          "evidence": "public model API metadata only; no weights fetched"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "repo": "VAST-AI-Research/TripoSR",
+      "url": "https://github.com/VAST-AI-Research/TripoSR",
+      "spdx": "MIT",
+      "archived": false,
+      "branch": "main",
+      "commit": "107cefdc244c39106fa830359024f6a2f1c78871",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "triposr",
+      "layer": "generation",
+      "code_license_review": "MIT code and pretrained model per README",
+      "summary_en": "Single-image 3D object mesh reconstruction.",
+      "summary_ja": "単一画像から3D物体メッシュ再構成。",
+      "requirements_en": "Python >=3.8, PyTorch, CUDA when available; default single-image ~6GB VRAM according to upstream.",
+      "requirements_ja": "Python 3.8以上、PyTorch、利用可能時CUDA。標準単一画像約6GB VRAMと上流記載。",
+      "review_en": "Subsecond claim depends on hardware/model setting; no own timing or Mac compatibility. Validate silhouette, topology, export.",
+      "review_ja": "1秒未満はハードウェア・設定依存。当方測定/Mac互換未確認。輪郭・トポロジー・出力確認。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": [
+        {
+          "id": "stabilityai/TripoSR",
+          "sha": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+          "license": "mit",
+          "license_tags": [
+            "license:mit"
+          ],
+          "gated": false,
+          "url": "https://huggingface.co/stabilityai/TripoSR",
+          "evidence": "public model API metadata only; no weights fetched"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "repo": "wgsxm/PartCrafter",
+      "url": "https://github.com/wgsxm/PartCrafter",
+      "spdx": "MIT",
+      "archived": false,
+      "branch": "main",
+      "commit": "3d773bf02fad51c7ab31a5615573fec93b287b30",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "partcrafter",
+      "layer": "generation",
+      "code_license_review": "MIT code; main/scene model cards MIT, background-removal model different terms",
+      "summary_en": "Structured generation of distinct mesh parts and scenes.",
+      "summary_ja": "独立部品メッシュ・シーンの構造化生成。",
+      "requirements_en": "Upstream Debian 12 NVIDIA H20 test, torch 2.5.1+cu124/Python3.11; generation CUDA >=8GB; optional Gemini API.",
+      "requirements_ja": "上流Debian12 H20、torch2.5.1+cu124/Python3.11試験、生成CUDA 8GB以上、任意Gemini API。",
+      "review_en": "Part identities/separation need review. Auto-download of models and images to external API must be prevented until approved; RMBG model terms separate.",
+      "review_ja": "部品ID・分離を確認。重み自動取得・画像外部API送信は承認まで禁止。RMBG条件は別。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": [
+        {
+          "id": "wgsxm/PartCrafter",
+          "sha": "69a0ffc1dad5e48e7e5ed91c0609f2b1276eb31f",
+          "license": "mit",
+          "license_tags": [
+            "license:mit"
+          ],
+          "gated": false,
+          "url": "https://huggingface.co/wgsxm/PartCrafter",
+          "evidence": "public model API metadata only; no weights fetched"
+        },
+        {
+          "id": "wgsxm/PartCrafter-Scene",
+          "sha": "0454bb8e595a2765e8cb1f17ffacad9ba159777a",
+          "license": "mit",
+          "license_tags": [
+            "license:mit"
+          ],
+          "gated": false,
+          "url": "https://huggingface.co/wgsxm/PartCrafter-Scene",
+          "evidence": "public model API metadata only; no weights fetched"
+        },
+        {
+          "id": "briaai/RMBG-1.4",
+          "sha": "da1d078376e6691105a5530a374a010627fc60b5",
+          "license": "other",
+          "license_tags": [
+            "license:other"
+          ],
+          "gated": false,
+          "url": "https://huggingface.co/briaai/RMBG-1.4",
+          "evidence": "public model API metadata only; no weights fetched"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "repo": "VAST-AI-Research/UniRig",
+      "url": "https://github.com/VAST-AI-Research/UniRig",
+      "spdx": "MIT",
+      "archived": false,
+      "branch": "main",
+      "commit": "6793c6640ff01c8fb389f3993434124bb43d2933",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "unirig",
+      "layer": "rigging",
+      "code_license_review": "MIT repository and HF model metadata; training datasets/inputs separate",
+      "summary_en": "Skeleton and skinning weight prediction for mesh assets.",
+      "summary_ja": "メッシュの骨格・スキニング重み推定。",
+      "requirements_en": "Python3.11/CUDA-compatible dependency stack; generation CUDA >=8GB per README.",
+      "requirements_ja": "Python3.11/CUDA対応依存。README生成CUDA 8GB以上。",
+      "review_en": "Not universal rig correctness; published initial checkpoint differs from planned full paper replication. Validate bone hierarchy, weights, deformation and export; assets separate.",
+      "review_ja": "全形状の正確なリグ保証なし。初期公開重みと論文再現予定を区別。階層・重み・変形・出力を確認、素材条件別。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": [
+        {
+          "id": "VAST-AI/UniRig",
+          "sha": "36842e2b5947e9e60f89275b83208c8e74071c63",
+          "license": "mit",
+          "license_tags": [
+            "license:mit"
+          ],
+          "gated": false,
+          "url": "https://huggingface.co/VAST-AI/UniRig",
+          "evidence": "public model API metadata only; no weights fetched"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "repo": "openscad/openscad",
+      "url": "https://github.com/openscad/openscad",
+      "spdx": "NOASSERTION",
+      "archived": false,
+      "branch": "master",
+      "commit": "6d93c0a8012c4ce257e0d6a639aa14f6f80ebf3b",
+      "readme": "README.md",
+      "license_paths": [
+        "COPYING"
+      ],
+      "id": "openscad",
+      "layer": "cad",
+      "code_license_review": "GNU GPL v2 text in COPYING with CGAL linking exception; component terms review",
+      "summary_en": "Code-first solid model for benign educational fixtures.",
+      "summary_ja": "コード主体のソリッドモデル、無害な教育用治具。",
+      "requirements_en": "Linux/Windows/macOS distribution or native build prerequisites.",
+      "requirements_ja": "Linux/Windows/macOS配布またはネイティブビルド要件。",
+      "review_en": "Check units, validity and export on simple non-weapon geometry; not structural/material/safety certification.",
+      "review_ja": "単純な非兵器形状で単位・妥当性・出力を確認。構造/材料/安全認証の代替不可。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": []
+    },
+    {
+      "number": 14,
+      "repo": "CadQuery/cadquery",
+      "url": "https://github.com/CadQuery/cadquery",
+      "spdx": "NOASSERTION",
+      "archived": false,
+      "branch": "master",
+      "commit": "5d71e5f8fefd399a12443bba4a87f6506992d7a0",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "cadquery",
+      "layer": "cad",
+      "code_license_review": "Apache-2.0 per README and LICENSE; OCP/OCCT terms separate",
+      "summary_en": "Python parametric B-rep CAD, STEP/STL exchange.",
+      "summary_ja": "PythonパラメトリックB-rep CAD、STEP/STL交換。",
+      "requirements_en": "Pinned README pip route supports Python 3.9–3.12; OCP wheels/platform limits; verify exact version.",
+      "requirements_ja": "固定READMEのpip経路Python3.9～3.12、OCP wheel/機種条件、版を確認。",
+      "review_en": "Verify units, geometry, tolerance and re-import for harmless fixtures; not manufacturing approval.",
+      "review_ja": "無害な治具の単位・形状・公差・再読込を確認。製造承認の代替なし。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": []
+    },
+    {
+      "number": 15,
+      "repo": "build123d/build123d",
+      "url": "https://github.com/build123d/build123d",
+      "spdx": "Apache-2.0",
+      "archived": false,
+      "branch": "main",
+      "commit": "a57e0e9de57b6760ffa71b47b57fbf4bb48a6002",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "id": "build123d",
+      "layer": "cad",
+      "code_license_review": "Apache-2.0; Open Cascade dependencies and assets separately",
+      "summary_en": "Python B-rep CAD and assembly/exchange workflow.",
+      "summary_ja": "Python B-rep CAD・アセンブリ・交換形式。",
+      "requirements_en": "Compatible Python/kernel runtime and optional viewer; exact wheel/platform fit not verified.",
+      "requirements_ja": "対応Python/カーネルと任意ビューア。wheel/機種適合未確認。",
+      "review_en": "Check final solids and units; browser viewer is not geometric validation; benign educational modeling only.",
+      "review_ja": "最終ソリッド・単位を確認。ブラウザ表示は形状検証ではない。無害な教育用のみ。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": []
+    },
+    {
+      "number": 16,
+      "repo": "elalish/manifold",
+      "url": "https://github.com/elalish/manifold",
+      "spdx": "Apache-2.0",
+      "archived": false,
+      "branch": "master",
+      "commit": "1b99184f5535d56ddaedc10ee7e3d1fa1a34b467",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "manifold",
+      "layer": "cad",
+      "code_license_review": "Apache-2.0",
+      "summary_en": "Mesh geometry/boolean processing and topological robustness.",
+      "summary_ja": "メッシュ形状・ブーリアン処理・位相頑健性。",
+      "requirements_en": "Select compatible Python/JS/native bindings and build dependencies.",
+      "requirements_ja": "対応Python/JS/ネイティブバインディングとビルド依存を選択。",
+      "review_en": "Does not mean every malformed mesh is printable or booleans never fail. Verify closed surfaces, degeneracy and intended topology.",
+      "review_ja": "壊れた全メッシュが印刷可能、ブーリアンが絶対成功という意味ではない。閉曲面・縮退・意図した位相を確認。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": []
+    },
+    {
+      "number": 17,
+      "repo": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "spdx": "MIT",
+      "archived": false,
+      "branch": "dev",
+      "commit": "7b4ee9e12a5589b0fac0c9be5f73f5c7acf4c8ef",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "threejs",
+      "layer": "rendering",
+      "code_license_review": "MIT library; example assets each require their own rights",
+      "summary_en": "Browser scene rendering, lighting and interaction.",
+      "summary_ja": "ブラウザシーン描画・照明・操作。",
+      "requirements_en": "WebGL/WebGPU capability and browser/device budget; pinned default branch is dev.",
+      "requirements_ja": "WebGL/WebGPU対応と端末予算。既定ブランチdevを記録。",
+      "review_en": "Not an asset generator; 4K performance depends on GPU, scene and quality. Pin released version for actual trial.",
+      "review_ja": "アセット生成器ではない。4K性能はGPU・シーン・品質依存。実験時にリリース版固定。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": []
+    },
+    {
+      "number": 18,
+      "repo": "Genesis-Embodied-AI/genesis-world",
+      "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
+      "spdx": "Apache-2.0",
+      "archived": false,
+      "branch": "main",
+      "commit": "c5c7499ed91fb41123d6414afdc6cc32433cb3a4",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "genesis",
+      "layer": "physics",
+      "code_license_review": "Apache-2.0 source; solvers, renderer, third-party assets/deps separate",
+      "summary_en": "General simulation and visualization for benign education/robotics research.",
+      "summary_ja": "無害な教育・ロボット一般研究向けシミュレーション/可視化。",
+      "requirements_en": "README Python >=3.12,<3.15; backend varies. CUDA, CPU, Apple Metal/MPS routes documented; IPC backend NVIDIA x86 Linux/Windows.",
+      "requirements_ja": "README Python3.12以上3.15未満。バックエンド別。CUDA/CPU/Apple Metal・MPS案内、IPCはNVIDIA x86 Linux/Windows。",
+      "review_en": "Not all solvers/platforms equal. Use harmless fixtures and known physical examples; no weapons/real safety/actuation validation.",
+      "review_ja": "全ソルバー・全機種等価ではない。無害な既知教材のみ。兵器・実安全・実作動の検証なし。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": []
+    },
+    {
+      "number": 19,
+      "repo": "playcanvas/supersplat",
+      "url": "https://github.com/playcanvas/supersplat",
+      "spdx": "MIT",
+      "archived": false,
+      "branch": "main",
+      "commit": "ad944eb8aca6eb0eff8c8e9f0e1848b269761b13",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "supersplat",
+      "layer": "splats",
+      "code_license_review": "MIT editor code; scene content/publication terms separate",
+      "summary_en": "Browser Gaussian splat inspection, editing and import/export.",
+      "summary_ja": "ブラウザでGaussian Splat確認・編集・入出力。",
+      "requirements_en": "Browser graphics support; local development Node.js >=20.19; WebMCP documented separately.",
+      "requirements_ja": "ブラウザ描画対応、ローカル開発Node.js20.19以上。WebMCP別資料。",
+      "review_en": "Splats are not editable watertight CAD meshes. No private scans/cloud upload or publication; verify visibility, import/export and data size.",
+      "review_ja": "Splatは編集可能な密閉CADメッシュではない。非公開スキャン・クラウド送信/公開なし。表示・入出力・容量確認。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": []
+    },
+    {
+      "number": 20,
+      "repo": "nerfstudio-project/gsplat",
+      "url": "https://github.com/nerfstudio-project/gsplat",
+      "spdx": "Apache-2.0",
+      "archived": false,
+      "branch": "main",
+      "commit": "512d366b67073d77ca099ede742683c165dfc23b",
+      "readme": "README.md",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "id": "gsplat",
+      "layer": "splats",
+      "code_license_review": "Apache-2.0 library; captured/training assets separate",
+      "summary_en": "CUDA rasterization and optimization primitives for Gaussian splats.",
+      "summary_ja": "CUDAによるGaussian Splat描画・最適化基盤。",
+      "requirements_en": "CUDA/Python bindings; pinned README states PyTorch >=2.7; wheels depend on OS/Python/Torch/CUDA; JIT may build code.",
+      "requirements_ja": "CUDA/Python。固定README PyTorch2.7以上。wheelはOS/Python/Torch/CUDA依存。JITビルドあり。",
+      "review_en": "Not a turnkey photo-to-mesh product. Mac/CPU capability not assumed; review scene input provenance, memory, actual frame quality.",
+      "review_ja": "写真からメッシュ一括生成器ではない。Mac/CPU適合は断定せず、入力出典・メモリ・描画品質を確認。",
+      "verification": "documentation-and-public-metadata-only",
+      "asset_rights": "Not independently cleared: review exact original/third-party assets, textures, model inputs, dataset and output terms.",
+      "overlap_reference": false,
+      "weight_metadata": []
+    }
+  ]
+}
